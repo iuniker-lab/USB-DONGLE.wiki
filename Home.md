@@ -31,15 +31,15 @@ Package includes
 
 
 # How to use
-Download the latest Raspbian image from [ https://www.raspberrypi.org/downloads/ ]
-Flash your SD card as usual using Etcher or Win32DiskImager
-Open up the "boot" partition and edit "config.txt", adding "dtoverlay=dwc2" to the bottom
-Open up "cmdline.txt" and add "modules-load=dwc2,g_ether" after "rootwait"
-Create a new file named "ssh" in the boot folder
-Insert this TF card to Raspberry Pi Zero/Zero W
-Pop your newly set up SD card into your Pi Zero
-plug it into a USB port and you should be able to SSH in to "raspberrypi.local",
-you will need Bonjour, iTunes or Quicktime installed in Windows or Avahi Daemon in Linux for this to work.
+* Download the latest Raspbian image from [ https://www.raspberrypi.org/downloads/ ]
+* Flash your SD card as usual using Etcher or Win32DiskImager
+* Open up the "boot" partition and edit "config.txt", adding "dtoverlay=dwc2" to the bottom
+* Open up "cmdline.txt" and add "modules-load=dwc2,g_ether" after "rootwait"
+* Create a new file named "ssh" in the boot folder
+* Insert this TF card to Raspberry Pi Zero/Zero W
+* Pop your newly set up SD card into your Pi Zero
+* plug it into a USB port and you should be able to SSH in to "raspberrypi.local",
+* you will need Bonjour, iTunes or Quicktime installed in Windows or Avahi Daemon in Linux for this to work.
 # FAQ
 Q: I bought your "USBc dongle for Raspberry Pi Zero/Zero W" and, in the "instruction sheet", it indicates that a line is added to the file "cmdline.txt" after "rootwait" and that it creates a file named "ssh" in the "boot" folder.
  A: 1. Please download the latest image from: https://downloads.raspberrypi.org/raspbian_full_latest and then, unzip it and flash it to your TF card, and then you will find a partition on your PC(windows) called boot,open it you will see the cmdline.txt file  
